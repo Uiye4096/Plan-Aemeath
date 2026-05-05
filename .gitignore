@@ -1,0 +1,21 @@
+# Runtime
+*.log
+*.lock
+__pycache__/
+*.pyc
+
+# Sensitive data (contains API keys & DB)
+data/cmd_config.json
+data/data_v4.db*
+data/dashboard.zip
+data/knowledge_base/
+data/temp/
+data/config/
+data/dist/
+
+# WeChat session state
+data/weixin_oc_*.json
+
+# Python env
+.venv/
+.python-version
